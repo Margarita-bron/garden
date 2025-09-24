@@ -1,0 +1,150 @@
+body {
+    background: #e6f2e6 url('https://cdn-icons-png.flaticon.com/512/415/415636.png') no-repeat bottom right;
+    background-size: 120px 120px;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: #2d4a1f;
+}
+
+.form-container,
+.confirm-container {
+    max-width: 500px;
+    margin: 40px auto;
+    background: #f9fff9;
+    padding: 25px 30px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(76, 175, 80, 0.3);
+    text-align: center;
+}
+
+h1,
+h2 {
+    position: relative;
+    color: #3a7d2d;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 30px;
+    font-weight: 700;
+    font-size: 2.8rem;
+    padding-bottom: 10px;
+}
+
+h2 {
+    font-weight: normal;
+    font-size: 1.8rem;
+}
+
+h1::after,
+h2::after {
+    content: '🍃';
+    position: absolute;
+    right: 50%;
+    transform: translateX(50%);
+    color: #4caf50;
+}
+
+h1::after {
+    font-size: 2.5rem;
+}
+
+h2::after {
+    font-size: 2rem;
+}
+
+.plant-name {
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: #2e662d;
+    margin-bottom: 25px;
+}
+
+label {
+    font-weight: 600;
+    color: #2e662d;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.form-control:focus {
+    border-color: #4caf50;
+    box-shadow: 0 0 6px #81c784;
+}
+
+button.btn-success,
+button.btn-primary {
+    background-color: #4caf50;
+    border: none;
+    width: 100%;
+    padding: 12px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    box-shadow: 0 4px 8px rgba(76, 175, 80, 0.4);
+    transition: background-color 0.3s ease;
+}
+
+button.btn-success:hover,
+button.btn-primary:hover {
+    background-color: #3a9a32;
+}
+
+button.btn-danger {
+    background-color: #d32f2f;
+    border: none;
+    width: 100%;
+    padding: 12px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+button.btn-danger:hover {
+    background-color: #9b2424;
+}
+
+.btn-secondary {
+    margin-top: 15px;
+    width: 100%;
+    font-weight: 600;
+}
+
+.back-link,
+.cancel-link {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    color: #357a38;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.back-link:hover,
+.cancel-link:hover {
+    text-decoration: underline;
+}
+
+.table {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+.table thead {
+    background: #4caf50;
+    color: #ffffff;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: #daf1da;
+}
+
+.btn-primary {
+    background-color: #357a38;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #285c2d;
+}
